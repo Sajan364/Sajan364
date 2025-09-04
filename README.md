@@ -1,16 +1,32 @@
-## Hi there 👋
+# 👋 Hi, I'm Sajan Rai
 
-<!--
-**Sajan364/Sajan364** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Motivated Civil Engineer specializing in **seismic design**, **performance-based seismic assessment**, and **retrofit of buildings**—currently working at Miyamoto International Nepal. I am passionate about continuous learning and growth, striving for excellence in seismic engineering, structural dynamics, and resilient building solutions.
 
-Here are some ideas to get you started:
+## 💼 Professional Background
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Civil Engineer** at Miyamoto International Nepal
+- Designer for seismic safety and performance-based projects, including national and international assignments
+- Experienced in retrofit strategies and advanced building analysis
+
+## 💻 Technical Skills
+
+- **Seismic design of buildings**
+- **Performance-based assessment and retrofit**
+- **Structural dynamics and earthquake engineering**
+- **Python programming** for engineering analysis and automation
+
+## 🚀 Projects
+
+- Involved in multiple national and international engineering projects, focusing on innovative and resilient structures
+
+## 🌱 Personal Motivation
+
+Driven by a passion for continuous learning and making structures safer and more resilient. I enjoy leveraging programming and engineering to solve complex problems and contribute to the built environment.
+
+## 📫 Connect with Me
+
+- [LinkedIn: Sajan Rai](https://www.linkedin.com/in/sajan-rai-755935235/)
+
+---
+
+*Striving for excellence in seismic engineering, structural dynamics, and performance-based seismic assessment and design.*
